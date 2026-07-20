@@ -1,0 +1,25 @@
+name: Morning Plan
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # adjust so it lands ~30-90 min before your local morning, accounting for offset + cron lag
+  workflow_dispatch: {}
+
+permissions:
+  issues: write
+  contents: read
+
+concurrency:
+  group: daily-plan-morning
+  cancel-in-progress: false
+
+jobs:
+  create-issue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const script = require('./scripts/create-morning-issue.js');
+            await script({ github, context, core });

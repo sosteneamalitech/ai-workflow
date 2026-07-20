@@ -1,0 +1,15 @@
+name: Daily Plan
+description: A single day's plan and checklist
+title: "Daily Plan — YYYY-MM-DD"
+labels: ["daily-plan"]
+body:
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      description: One task per line, will be rendered as checkboxes
+      placeholder: |
+        - [ ] Task one
+        - [ ] Task two
+    validations:
+      required: true

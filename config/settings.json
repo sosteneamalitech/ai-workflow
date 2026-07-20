@@ -1,0 +1,14 @@
+{
+  "labels": {
+    "daily": "daily-plan"
+  },
+  "timezoneOffsetMinutes": 120,
+  "mentionUsername": "your-github-username",
+  "completionThresholds": {
+    "great": 80,
+    "okay": 50
+  },
+  "personaName": "Coach Sam",
+  "closePreviousIssueOnRollover": true,
+  "maxRolloverStreak": 3
+}

@@ -1,0 +1,25 @@
+name: Evening Check-in
+
+on:
+  schedule:
+    - cron: "0 17 * * *"  # adjust for your timezone offset; see README §Scheduling
+  workflow_dispatch: {}
+
+permissions:
+  issues: write
+  contents: read
+
+concurrency:
+  group: daily-plan-evening
+  cancel-in-progress: false
+
+jobs:
+  post-comment:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const script = require('./scripts/post-evening-comment.js');
+            await script({ github, context, core });

@@ -2,7 +2,7 @@ name: Evening Check-in
 
 on:
   schedule:
-    - cron: "0 17 * * *"  # adjust for your timezone offset; see README §Scheduling
+    - cron: "30 18 * * *"  # 8:30 PM local in Rwanda (UTC+2)
   workflow_dispatch: {}
 
 permissions:

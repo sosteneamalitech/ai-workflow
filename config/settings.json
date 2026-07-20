@@ -3,7 +3,7 @@
     "daily": "daily-plan"
   },
   "timezoneOffsetMinutes": 120,
-  "mentionUsername": "your-github-username",
+  "mentionUsername": "sosteneamalitech",
   "completionThresholds": {
     "great": 80,
     "okay": 50

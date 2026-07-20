@@ -2,7 +2,7 @@ name: Morning Plan
 
 on:
   schedule:
-    - cron: "0 6 * * *"   # adjust so it lands ~30-90 min before your local morning, accounting for offset + cron lag
+    - cron: "30 5 * * *"   # 7:30 AM local in Rwanda (UTC+2)
   workflow_dispatch: {}
 
 permissions:
